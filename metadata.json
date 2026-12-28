@@ -1,0 +1,6 @@
+{
+  "name": "Flat Blueprint 3D",
+  "description": "Interactive 3D architectural flat shell viewer built to exact blueprint dimensions with daylight rendering, procedural tile finishes, interactive doors, and orbit/walkthrough navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
